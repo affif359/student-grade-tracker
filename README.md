@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Grade Tracker
 
 A simple Java console application to manage student grades.
@@ -18,3 +19,6 @@ A simple Java console application to manage student grades.
 ## Output Screenshot
 
 ![Program Output](screenshot/output.png)
+=======
+
+>>>>>>> 8c6b8b08162a9a24f9c1054854547220b8e5b277
